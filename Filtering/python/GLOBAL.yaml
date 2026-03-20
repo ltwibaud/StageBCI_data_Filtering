@@ -1,0 +1,10 @@
+
+filter:
+  fs      = 250 
+  lowcut  = 1.5 
+  highcut = 20
+  order   = 6
+
+board:
+  PORT = "COM3"
+  BAUDRATE = 115200
